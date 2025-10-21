@@ -59,6 +59,7 @@ OPENROUTER_API_KEY=sk-or-... humanify openrouter input.js
 |----------|-------------|---------|
 | `OPENAI_API_KEY` | Your OpenAI API key | (required) |
 | `OPENAI_BASE_URL` | Custom API endpoint | `https://api.openai.com/v1` |
+| `OPENAI_MODEL` | Default model to use | `gpt-4o-mini` |
 
 **Get your key**: https://platform.openai.com/api-keys
 
@@ -67,6 +68,7 @@ OPENROUTER_API_KEY=sk-or-... humanify openrouter input.js
 |----------|-------------|---------|
 | `OPENROUTER_API_KEY` | Your OpenRouter API key | (required) |
 | `OPENROUTER_BASE_URL` | Custom API endpoint | `https://openrouter.ai/api/v1` |
+| `OPENROUTER_MODEL` | Default model to use | `anthropic/claude-3.5-sonnet` |
 
 **Get your key**: https://openrouter.ai/keys
 
@@ -74,6 +76,7 @@ OPENROUTER_API_KEY=sk-or-... humanify openrouter input.js
 | Variable | Description | Default |
 |----------|-------------|---------|
 | `GEMINI_API_KEY` | Your Google AI Studio API key | (required) |
+| `GEMINI_MODEL` | Default model to use | `gemini-1.5-flash` |
 
 **Get your key**: https://aistudio.google.com/app/apikey
 

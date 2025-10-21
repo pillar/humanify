@@ -11,7 +11,11 @@ import { parseNumber } from "../number-utils.js";
 export const azure = cli()
   .name("gemini")
   .description("Use Google Gemini/AIStudio API to unminify code")
-  .option("-m, --model <model>", "The model to use", "gemini-1.5-flash")
+  .option(
+    "-m, --model <model>",
+    "The model to use",
+    env("GEMINI_MODEL") ?? "gemini-1.5-flash"
+  )
   .option("-o, --outputDir <output>", "The output directory", "output")
   .option(
     "--contextSize <contextSize>",

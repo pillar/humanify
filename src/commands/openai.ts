@@ -11,7 +11,11 @@ import { DEFAULT_CONTEXT_WINDOW_SIZE } from "./default-args.js";
 export const openai = cli()
   .name("openai")
   .description("Use OpenAI's API to unminify code")
-  .option("-m, --model <model>", "The model to use", "gpt-4o-mini")
+  .option(
+    "-m, --model <model>",
+    "The model to use",
+    env("OPENAI_MODEL") ?? "gpt-4o-mini"
+  )
   .option("-o, --outputDir <output>", "The output directory", "output")
   .option(
     "-k, --apiKey <apiKey>",

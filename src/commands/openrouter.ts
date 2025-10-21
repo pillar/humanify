@@ -14,7 +14,7 @@ export const openrouter = cli()
   .option(
     "-m, --model <model>",
     "The model to use (e.g., anthropic/claude-3-haiku, openai/gpt-4o-mini)",
-    "anthropic/claude-3.5-sonnet"
+    env("OPENROUTER_MODEL") ?? "anthropic/claude-3.5-sonnet"
   )
   .option("-o, --outputDir <output>", "The output directory", "output")
   .option(
